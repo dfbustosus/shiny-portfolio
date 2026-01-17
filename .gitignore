@@ -47,3 +47,17 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+# SQLite databases (generated at runtime)
+*.sqlite
+*.db
+
+# renv library (if using renv)
+renv/library/
+renv/staging/
+
+# Mac OS
+.DS_Store
+
+# Shiny logs
+*.log
